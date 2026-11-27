@@ -422,6 +422,11 @@ INPUT .\src\geometry\common_geometry_operations.h
 INPUT .\_minted\03DF33623D08B55FE04C9FA910748D12.highlight.minted
 INPUT .\_minted\03DF33623D08B55FE04C9FA910748D12.highlight.minted
 INPUT _minted\03DF33623D08B55FE04C9FA910748D12.highlight.minted
+INPUT .\src\geometry\geometry_rotations.h
+INPUT .\src\geometry\geometry_rotations.h
+INPUT .\_minted\92C8483F9843CDB9E806D82D7FAC58E6.highlight.minted
+INPUT .\_minted\92C8483F9843CDB9E806D82D7FAC58E6.highlight.minted
+INPUT _minted\92C8483F9843CDB9E806D82D7FAC58E6.highlight.minted
 INPUT .\src\miscellaneous\pair_counting_sort.h
 INPUT .\src\miscellaneous\pair_counting_sort.h
 INPUT .\_minted\101404D85B4DE8E0308BA2CBF88AFF88.highlight.minted
@@ -432,11 +437,6 @@ INPUT .\src\miscellaneous\alien_trick.h
 INPUT .\_minted\D673A2CD0EB9993362B0CFB19B36D563.highlight.minted
 INPUT .\_minted\D673A2CD0EB9993362B0CFB19B36D563.highlight.minted
 INPUT _minted\D673A2CD0EB9993362B0CFB19B36D563.highlight.minted
-INPUT .\src\miscellaneous\interval_container.h
-INPUT .\src\miscellaneous\interval_container.h
-INPUT .\_minted\6017137534FD9438787FC1F2302D2192.highlight.minted
-INPUT .\_minted\6017137534FD9438787FC1F2302D2192.highlight.minted
-INPUT _minted\6017137534FD9438787FC1F2302D2192.highlight.minted
 INPUT .\src\miscellaneous\ternary_search.h
 INPUT .\src\miscellaneous\ternary_search.h
 INPUT .\_minted\86E7950DD0C98F513AD1B0CA4DE63321.highlight.minted

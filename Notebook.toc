@@ -49,11 +49,11 @@
 \contentsline {subsection}{\numberline {7.2}Convex Hull}{21}{}%
 \contentsline {subsection}{\numberline {7.3}Manhattan MST}{21}{}%
 \contentsline {subsection}{\numberline {7.4}Common Geometry Operations}{21}{}%
+\contentsline {subsection}{\numberline {7.5}Geomtry Rotations}{22}{}%
 \contentsline {section}{\numberline {8}Miscellaneous}{22}{}%
 \contentsline {subsection}{\numberline {8.1}Pair Counting Sort}{22}{}%
-\contentsline {subsection}{\numberline {8.2}Alien Trick}{22}{}%
-\contentsline {subsection}{\numberline {8.3}Interval Container}{23}{}%
-\contentsline {subsection}{\numberline {8.4}Ternary Search}{23}{}%
+\contentsline {subsection}{\numberline {8.2}Alien Trick}{23}{}%
+\contentsline {subsection}{\numberline {8.3}Ternary Search}{23}{}%
 \contentsline {section}{\numberline {9}Math Extra}{24}{}%
 \contentsline {subsection}{\numberline {9.1}Combinatorial formulas}{24}{}%
 \contentsline {subsection}{\numberline {9.2}Binomial coefficients}{24}{}%
