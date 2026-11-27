@@ -214,11 +214,58 @@
 	{cpp}{src/graphs/dsu_on_tree(Sack).h}
 	\noindent\hrulefill
 
-    \Algorithm{MO On Tree}
-	{}
-	{}
-	{cpp}{src/graphs/MO_on_tree.h}
-	\noindent\hrulefill
+    % \Algorithm{MO On Tree}
+	% {}
+	% {}
+	% {cpp}{src/graphs/MO_on_tree.h}
+	% \noindent\hrulefill
+
+\subsection{Mo's Algorithm on Tree}
+
+\textbf{Euler Tour:}
+Record each node twice: when entering ($tin[u]$)
+and leaving ($tout[u]$). The Euler array has length $2N$.
+
+\textbf{Path Conversion:}
+Assume $tin[u] \le tin[v]$ and let $w = LCA(u,v)$.
+\[
+[l,r] =
+\begin{cases}
+[tin[u],tin[v]], & w=u,\\
+[tout[u],tin[v]], & w\ne u.
+\end{cases}
+\]
+A node belongs to the path iff it appears an odd number
+of times in $[l,r]$, except for $w$ when $w\ne u$.
+In this case, temporarily add $w$ before answering
+and remove it afterward.
+
+\textbf{Toggle:}
+Maintain $active[u]$ for each node.
+When adding or removing an Euler position $i$,
+toggle the state of $u=euler[i]$:
+\[
+active[u] \gets active[u] \oplus 1.
+\]
+Add or remove the contribution of $u$ accordingly.
+
+\textbf{With Updates (3D Mo):}
+Represent each query by $(l,r,t)$, where $t$ is
+the number of preceding updates.
+Sort by $(\lfloor l/B\rfloor,\lfloor r/B\rfloor,t)$.
+When applying or reverting an update on $u$,
+remove its old contribution if active, change its value,
+then add its new contribution if active.
+
+\textbf{Complexity:}
+\begin{itemize}
+  \item 2D Mo: $B \approx N/\sqrt{Q}$,
+        time $O(N\sqrt{Q})$.
+  \item 3D Mo: $B \approx N^{2/3}$,
+        time $O(N^{5/3})$ for $Q,U=O(N)$.
+\end{itemize}
+Assume $O(1)$ state operations; exclude sorting
+and LCA processing.
 
     % \Algorithm{Knapsack On Tree}
 	% {}
@@ -357,11 +404,11 @@
 	{cpp}{src/miscellaneous/pair_counting_sort.h}
 	\noindent\hrulefill
 
-    \Algorithm{Alien Trick}
-	{}
-	{}
-	{cpp}{src/miscellaneous/alien_trick.h}
-	\noindent\hrulefill
+    % \Algorithm{Alien Trick}
+	% {}
+	% {}
+	% {cpp}{src/miscellaneous/alien_trick.h}
+	% \noindent\hrulefill
 
     % \Algorithm{Interval Container}
 	% {}
@@ -373,6 +420,12 @@
 	{}
 	{}
 	{cpp}{src/miscellaneous/ternary_search.h}
+	\noindent\hrulefill
+
+    \Algorithm{Big Int}
+	{}
+	{}
+	{cpp}{src/miscellaneous/big_int.h}
 	\noindent\hrulefill
 
 \section{Math Extra}
